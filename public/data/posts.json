@@ -1,0 +1,5 @@
+[
+  { "id": 1, "title": "Vue 3 を始めました", "author": "佐藤", "body": "テンプレート構文が HTML に近くて分かりやすいです。" },
+  { "id": 2, "title": "ref と reactive の違い", "author": "鈴木", "body": "script の中では ref に .value が必要なことを覚えました。" },
+  { "id": 3, "title": "コンポーネント分割のコツ", "author": "高橋", "body": "まずは繰り返し出てくる部分から部品にするのがおすすめです。" }
+]

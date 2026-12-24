@@ -1,0 +1,8 @@
+[
+  { "id": 1, "name": "佐藤 一郎", "department": "開発部", "email": "sato@example.com", "active": true },
+  { "id": 2, "name": "鈴木 花子", "department": "営業部", "email": "suzuki@example.com", "active": true },
+  { "id": 3, "name": "高橋 健太", "department": "開発部", "email": "takahashi@example.com", "active": false },
+  { "id": 4, "name": "田中 美咲", "department": "総務部", "email": "tanaka@example.com", "active": true },
+  { "id": 5, "name": "伊藤 大輔", "department": "開発部", "email": "ito@example.com", "active": true },
+  { "id": 6, "name": "渡辺 由美", "department": "営業部", "email": "watanabe@example.com", "active": false }
+]

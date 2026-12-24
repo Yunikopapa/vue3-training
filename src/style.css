@@ -1,0 +1,72 @@
+/* 研修アプリ全体の共通スタイル */
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: 'Hiragino Sans', 'Meiryo', 'Yu Gothic', sans-serif;
+  color: #2c3e50;
+  line-height: 1.7;
+}
+h1 {
+  border-bottom: 3px solid #42b883;
+  padding-bottom: 4px;
+}
+h2 {
+  margin-top: 32px;
+  font-size: 20px;
+}
+button {
+  cursor: pointer;
+  padding: 4px 12px;
+  margin: 2px 4px 2px 0;
+  border: 1px solid #42b883;
+  background: #fff;
+  color: #2c3e50;
+  border-radius: 4px;
+  font-size: 14px;
+}
+button:hover:not(:disabled) {
+  background: #42b883;
+  color: #fff;
+}
+button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+input,
+select,
+textarea {
+  padding: 4px 8px;
+  font-size: 14px;
+  border: 1px solid #b0bec5;
+  border-radius: 4px;
+}
+code {
+  background: #f1f4f6;
+  padding: 1px 6px;
+  border-radius: 3px;
+  font-size: 0.9em;
+}
+/* 補足説明 */
+.note {
+  background: #f0f9f4;
+  border-left: 4px solid #42b883;
+  padding: 8px 12px;
+  font-size: 14px;
+}
+/* 演習の要件 */
+.requirements {
+  background: #fff8e1;
+  border-left: 4px solid #f5a623;
+  padding: 8px 12px 8px 32px;
+  font-size: 14px;
+}
+.error {
+  color: #d32f2f;
+  font-size: 13px;
+}
+.done {
+  text-decoration: line-through;
+  color: #9e9e9e;
+}
